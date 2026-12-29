@@ -1,37 +1,93 @@
-# Beyond the Stopwatch: WR/DB Combine Movement Scanner
+# Beyond the Stopwatch
 
-This project builds a compact, reproducible scanner for NFL Big Data Bowl 2027. It compares Combine sensor movement profiles with first-season NFL outcomes for wide receivers and defensive backs.
+## Testing whether Combine movement carries into NFL play for WRs and DBs
 
-## Files
+The NFL Combine measures athletes in controlled drills. NFL football asks them to move in response to routes, opponents, and the ball. This project asks whether movement patterns seen at the Combine show up again during a player's rookie season.
 
-- `analyze.py` reads the competition archive and writes prospect profiles, attempt-level Combine measures, rookie outcomes, historical comps, game-tracking movement, and a newest-class validation summary.
-- `writeup_draft.md` is the current competition writeup draft and analysis plan.
-- `scanner_notebook.ipynb` is the self-contained Kaggle notebook version. Add the competition archive or extracted CSVs as notebook input.
-- `outputs/` contains generated tables and figures from the local archive.
+The scanner links 2023–2025 Combine tracking with rookie NFL pass-play tracking. It builds comparable movement profiles for wide receivers (WRs) and defensive backs (DBs), then checks whether a player's relative movement traits persist from the drill setting to game situations. It also gives scouts a way to search for a prospect, inspect their movement profile, and find earlier prospects with similar sensor measurements.
 
-## Run locally
+The goal is to make a useful scouting question easier to investigate—not to claim that a Combine score can guarantee NFL success.
+
+## What the analysis found
+
+- **WR movement rankings showed little carryover.** Across braking, re-acceleration, direction change, and path efficiency, pooled Combine-to-game associations were close to zero.
+- **DB braking is a potential film-review flag.** Combine braking rank was inversely associated with rookie pass-play braking rank (Spearman ρ = −0.386; 95% player-bootstrap interval −0.597 to −0.157; 86 players). The association varied across draft classes, so it is an exploratory lead rather than a stable scouting rule.
+- **The sensor features did not consistently improve rookie outcome forecasts.** On the held-out 2025 class, adding the four sensor measures slightly reduced WR prediction error but weakened rank ordering. For DBs it modestly improved rank correlation while increasing prediction error.
+
+![Class-specific and pooled Combine-to-game movement associations](outputs/movement_transfer.png)
+
+*Dots show draft-class estimates. Diamonds and bars show class-adjusted pooled estimates and 95% player-bootstrap intervals.*
+
+## How it works
+
+### Movement profiles
+
+The analysis turns 10 Hz tracking into four movement measures: braking, re-acceleration, direction change, and path efficiency. It summarizes player attempts and standardizes results within draft year, position, and drill, so different drills are compared on a common scale without treating them as the same task.
+
+WR profiles use tracked route drills. DB profiles use backpedal and transition, W, and box drills. For game movement, the scanner isolates player tracking from `ball_snap` through `pass_forward`: WRs must have a recorded route, and DBs must have a defensive pass-play coverage assignment. Play measurements are reduced to player-level rookie medians for the transfer analysis.
+
+The archive contains 30,436 qualifying rookie pass plays for 80 WRs and 86 DBs. Players without qualifying tracked pass plays stay in the prospect and outcome tables, but do not enter the movement-transfer correlations.
+
+### Prospect scanner
+
+The Kaggle notebook includes `scan_prospect(query)`. Search with a player's NFL ID or a name fragment to view:
+
+- traditional Combine results and sensor movement measures
+- rookie-game movement when qualifying tracking is available
+- the three closest earlier-class sensor profiles
+- held-out forecast results when available
+
+Historical matches are comparison points for further review, not claims that two players will have the same career.
+
+### Forecast context
+
+The outcome models use traditional Combine measurements, then add four position-specific sensor measures. Models are fit on the 2023 and 2024 classes, with ridge regularization selected on the 2024 class, and evaluated on all 37 WRs and 37 DBs in the held-out 2025 class.
+
+| Position | Model | 2025 MAE | Rank correlation |
+|:--|:--|--:|--:|
+| WR | Traditional Combine | 0.747 | 0.584 |
+| WR | Traditional + sensors | 0.732 | 0.314 |
+| DB | Traditional Combine | 0.834 | 0.357 |
+| DB | Traditional + sensors | 0.844 | 0.392 |
+
+![Held-out 2025 rookie outcome forecasts](outputs/heldout_scanner_validation.png)
+
+The WR outcome combines rookie route opportunity, target rate, and yards per route. The DB outcome measures rookie defensive role using defensive player-play counts; it is not a coverage-quality grade. Forecast uncertainty bands describe training-sample variation and are not calibrated prediction intervals.
+
+## Run it locally
+
+### Requirements
+
+- Python 3.10 or newer
+- The NFL Big Data Bowl 2027 data archive from [Kaggle](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027)
+
+### Setup and run
 
 ```bash
+python -m venv .venv
+source .venv/bin/activate
 python -m pip install -r requirements.txt
 python analyze.py /path/to/nfl-big-data-bowl-2027.zip
 ```
 
-The script uses pandas, NumPy, scikit-learn, SciPy, and Matplotlib. It reads the CSV files directly inside the zip and does not expand the large game tracking files.
+You can also pass an extracted dataset folder instead of a ZIP file. The script reads large game-tracking CSVs in chunks and writes tables and figures to `outputs/` by default. To choose another output folder:
 
-## Outcome definitions
+```bash
+python analyze.py /path/to/nfl-big-data-bowl-2027.zip --out-dir /path/to/output-folder
+```
 
-- **WR rookie score:** average of within-draft-class standardized log route count, target rate, and yards per route. Prospects without rookie play rows receive zero route, target, and receiving production rather than being omitted.
-- **DB rookie score:** within-draft-class standardized log count of defensive player-play rows. Prospects without rookie defensive rows receive zero usage. This measures early role and deployment, not coverage quality.
-- **Validation:** fit on 2023 and 2024 classes, evaluate on the 2025 class. Ridge regularization is selected using 2023-to-2024 validation. Compare traditional Combine results with traditional results plus four position-drill sensor measures. Bootstrap bands show training-sample instability and are not calibrated player prediction intervals.
+## Repository map
 
-The model uses four position-specific movement measures: WR route drills and DB backpedal/transition, W, and box drills. Speed is smoothed over three frames; acceleration/deceleration uses 0.3-second windows, and direction change is a separate trait. Features are standardized within draft year, position, and drill name before drill families are combined. 40-yard top speed stays on the scorecard but is excluded from the model because it strongly tracks traditional 40 time. The 3-cone and short-shuttle tracking summaries also stay visible but are excluded from prediction because coverage is only about 22–39% by cohort.
+| File or folder | Purpose |
+|:--|:--|
+| `scanner_notebook.ipynb` | Self-contained Kaggle notebook with analysis, figures, and `scan_prospect()` lookup |
+| `analyze.py` | Local command-line analysis pipeline |
+| `writeup_draft.md` | Competition writeup draft |
+| `outputs/` | Generated prospect tables, model results, movement-transfer estimates, and figures |
+| `requirements.txt` | Python dependencies |
 
-The direct transfer layer uses rookie pass-play tracking from ball snap through pass forward. It measures WR movement on tracked routes and DB movement on defensive plays with a coverage assignment. Players with no qualifying tracked pass plays are omitted from movement correlations, while their Combine and rookie outcome rows remain in the scanner profile. `movement_transfer_results.csv` reports within-class Spearman estimates and class-stratified Fisher-z pooled estimates with player-bootstrap 95% intervals; the player-level and play-level metrics are in `rookie_game_movement.csv` and `rookie_game_movement_plays.csv`.
+## Reading the results responsibly
 
-In the notebook, `scan_prospect(query)` looks up a WR or DB by NFL ID or name fragment, shows the Combine scorecard, lists the three closest sensor profiles from earlier draft classes, and displays the held-out forecast when one is available.
+The archive has 229 WR/DB Combine prospects across three draft classes and no QB Combine cohort. Only three classes are available, movement-transfer comparisons include players with qualifying rookie tracking, and several factors outside the Combine affect NFL opportunities and movement. The eight position-by-trait transfer comparisons are exploratory and are not adjusted for multiple comparisons.
 
-## Current limits
-
-The archive contains 229 WR/DB Combine prospects across three draft classes and no QB Combine cohort. Every prospect is included in the rookie outcome table; no rookie play rows count as zero recorded usage. DB game outcomes support a role scan more strongly than a coverage-quality scan. Results should be presented as exploratory and relative to the included cohorts.
-
-The updated held-out 2025 comparison is in `outputs/heldout_2025_validation.csv`. Adding position-drill sensors slightly lowers WR MAE but weakens its rank correlation; it raises DB MAE while improving rank correlation modestly. The direct transfer table shows little WR rank persistence, while DB Combine braking is inversely associated with rookie pass-play braking in the pooled sample; inspect per-class estimates and uncertainty before using it. Treat the scan as a historical comparison aid, not a validated predictor.
+Use the scanner to generate questions for film review and to organize historical comparisons. Treat the estimates as relative to these cohorts—not as a stand-alone player grade or a guarantee of future performance.
