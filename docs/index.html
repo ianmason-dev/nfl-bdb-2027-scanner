@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10232e">
+  <meta name="description" content="A scouting research project testing whether NFL Combine movement carries into rookie pass-play movement for wide receivers and defensive backs.">
+  <title>Beyond the Stopwatch — Combine Movement Scanner</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Beyond the Stopwatch home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>BEYOND THE STOPWATCH</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#finding">Finding</a>
+      <a href="#scanner">Prospect scanner</a>
+      <a href="#method">Method</a>
+    </nav>
+    <a class="nav-link" href="https://www.kaggle.com/competitions/nfl-big-data-bowl-2027" target="_blank" rel="noreferrer">Big Data Bowl 2027 <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> NFL BIG DATA BOWL 2027 · MOVEMENT TRANSFER</p>
+        <h1>Beyond the<br><em>stopwatch.</em></h1>
+        <p class="hero-subtitle">Testing whether Combine movement carries into NFL play for wide receivers and defensive backs.</p>
+        <p class="hero-body">A controlled drill and a live route ask different questions of an athlete. This project compares movement signatures across both settings and shows where the signal holds, where it fades, and how uncertain the evidence is.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#finding">Explore the finding <span aria-hidden="true">↓</span></a>
+          <a class="button button-text" href="#scanner">Search a prospect <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-tags" aria-label="Project scope"><span>WR + DB</span><span>2023–2025 cohorts</span><span>10 Hz tracking</span></div>
+      </div>
+      <div class="hero-visual" aria-label="American football and movement paths">
+        <img src="../assets/football-in-grass.jpg" alt="American football resting on grass">
+        <svg class="hero-trajectories" viewBox="0 0 560 500" role="img" aria-label="Illustrative player movement paths">
+          <path class="path path-a" d="M5 370 C105 342 112 194 218 210 S345 330 390 224 482 104 565 122"/>
+          <path class="path path-b" d="M5 435 C130 390 188 320 256 320 S392 220 450 274 510 300 565 236"/>
+          <g class="nodes-a"><circle cx="5" cy="370" r="7"/><circle cx="218" cy="210" r="7"/><circle cx="390" cy="224" r="7"/><circle cx="565" cy="122" r="7"/></g>
+          <g class="nodes-b"><circle cx="5" cy="435" r="6"/><circle cx="256" cy="320" r="6"/><circle cx="450" cy="274" r="6"/></g>
+        </svg>
+        <div class="visual-label"><span class="signal-dot"></span> MOVEMENT, MEASURED IN CONTEXT</div>
+      </div>
+    </section>
+
+    <section class="stat-strip wrap" aria-label="Study scale">
+      <div><strong>229</strong><span>Combine prospects</span></div>
+      <div><strong>30,436</strong><span>Tracked rookie pass plays</span></div>
+      <div><strong>4</strong><span>Movement traits</span></div>
+      <div><strong>3</strong><span>Draft classes</span></div>
+    </section>
+
+    <section class="section wrap finding-section" id="finding">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> THE SIGNAL</p><h2>Some Combine movement<br>doesn’t travel to Sunday.</h2></div>
+        <p class="section-intro">The clearest exploratory result is a braking mismatch for DBs. WR movement rankings, by comparison, show little rank persistence into rookie routes.</p>
+      </div>
+      <div class="finding-grid">
+        <article class="signal-card">
+          <div class="signal-top"><span class="signal-kicker">DB · BRAKING</span><span class="signal-mark" aria-hidden="true">↘</span></div>
+          <p class="signal-value">−0.386</p>
+          <p class="signal-title">Combine braking rank ↔ rookie game braking rank</p>
+          <div class="interval"><span>95% player-bootstrap interval</span><strong>−0.597 to −0.157</strong></div>
+          <p class="signal-note">The association is negative in all three classes, strongest in 2024 and smaller with wide uncertainty in 2025. Treat it as a film-review question, not a grade.</p>
+        </article>
+        <div class="chart-card">
+          <div class="chart-header"><div><p class="chart-kicker">COMBINE → GAME</p><h3>Movement transfer by trait</h3></div><span class="chart-unit">Spearman ρ</span></div>
+          <img src="../outputs/movement_transfer.png" alt="Forest plot of class-specific and pooled movement-transfer associations. DB braking is the strongest negative association; most other associations cross zero.">
+          <p class="chart-caption">Class dots show each draft cohort. Diamonds and bars show class-adjusted estimates and 95% bootstrap intervals.</p>
+        </div>
+      </div>
+      <div class="finding-footnote"><span aria-hidden="true">i</span><p>Eight position-by-trait comparisons are exploratory; intervals are not adjusted for multiple comparisons. See the <a href="../writeup_draft.md">full writeup</a> for data definitions and limits.</p></div>
+    </section>
+
+    <section class="section scanner-section" id="scanner">
+      <div class="wrap">
+        <div class="section-heading scanner-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> INTERACTIVE SCOUTING VIEW</p><h2>Look up a prospect.</h2></div>
+          <p class="section-intro">Search by name or NFL ID to compare Combine traits with available rookie tracking, then inspect similar earlier-class profiles.</p>
+        </div>
+        <div class="scanner-panel">
+          <form id="search-form" class="search-bar" role="search">
+            <label class="sr-only" for="player-search">Search player name or NFL ID</label>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="player-search" name="q" type="search" placeholder="Search a name or NFL ID…" autocomplete="off">
+            <label class="sr-only" for="position-filter">Filter by position</label>
+            <select id="position-filter" aria-label="Filter by Combine position"><option value="ALL">All positions</option><option value="WR">WR</option><option value="DB">DB</option></select>
+            <select id="year-filter" aria-label="Filter by draft class"><option value="ALL">All years</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option></select>
+            <button type="submit">Search</button>
+          </form>
+          <div class="scanner-content">
+            <aside class="search-results" aria-label="Prospect results"><div class="results-head"><span>PROSPECTS</span><span id="result-count">Loading…</span></div><div id="result-list" class="result-list" aria-live="polite"></div></aside>
+            <section id="player-detail" class="player-detail" aria-live="polite"><div class="empty-detail"><span class="empty-glyph">↗</span><h3>Choose a prospect</h3><p>Select a player to see their Combine profile, rookie tracking sample, and closest historical sensor matches.</p></div></section>
+          </div>
+          <p class="scanner-disclaimer">Historical matches are profile neighbors, not career predictions. A blank game measure means qualifying player tracking was unavailable.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap forecast-section" id="forecast">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> FORECAST CONTEXT</p><h2>Sensor features don’t<br>improve every forecast.</h2></div>
+        <p class="section-intro">The 2025 holdout shows mixed results. Sensors slightly reduced WR error but weakened ranking; for DBs they improved ranking modestly while raising error.</p>
+      </div>
+      <div class="forecast-card">
+        <img src="../outputs/heldout_scanner_validation.png" alt="Observed versus predicted 2025 rookie outcome scores for traditional and sensor-augmented models, separated for WRs and DBs.">
+        <div class="forecast-table-wrap">
+          <table><caption>2025 held-out results</caption><thead><tr><th scope="col">Position</th><th scope="col">Model</th><th scope="col">MAE ↓</th><th scope="col">Rank ρ ↑</th></tr></thead><tbody>
+            <tr><th scope="row">WR</th><td>Traditional</td><td>0.747</td><td>0.584</td></tr><tr><th scope="row">WR</th><td>+ sensors</td><td>0.732</td><td>0.314</td></tr><tr><th scope="row">DB</th><td>Traditional</td><td>0.834</td><td>0.357</td></tr><tr><th scope="row">DB</th><td>+ sensors</td><td>0.844</td><td>0.392</td></tr>
+          </tbody></table>
+          <p>Small held-out cohorts; these numbers are context, not a validated player-grade claim.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section method-section" id="method">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> HOW THE SCANNER WORKS</p><h2>From controlled drill<br>to game movement.</h2></div>
+          <p class="section-intro">Measures are standardized within draft year, position, and drill. Transfer is evaluated within class before estimates are pooled.</p>
+        </div>
+        <img class="method-map" src="../assets/movement-method.svg" alt="Four-stage method: Combine tracking, movement profiles, rookie pass plays, and class-aware transfer test.">
+        <ol class="mobile-method" aria-label="Four steps in the analysis">
+          <li><span>01</span><strong>Combine tracking</strong><small>WR route drills; DB backpedal, W, and box drills.</small></li>
+          <li><span>02</span><strong>Movement profile</strong><small>Braking, re-acceleration, turns, and path efficiency.</small></li>
+          <li><span>03</span><strong>Rookie pass plays</strong><small>WR routes and DB coverage-assigned plays.</small></li>
+          <li><span>04</span><strong>Transfer test</strong><small>Within-class ranks, pooled estimates, and uncertainty.</small></li>
+        </ol>
+        <div class="trait-grid"><article><span>01</span><h3>Braking</h3><p>Lower-tail speed slope over 0.3-second windows.</p></article><article><span>02</span><h3>Re-acceleration</h3><p>Upper-tail speed slope over the same interval.</p></article><article><span>03</span><h3>Direction change</h3><p>Summed turn angle while speed is above 0.5.</p></article><article><span>04</span><h3>Path efficiency</h3><p>Net displacement divided by path length.</p></article></div>
+        <div class="limits-grid"><div><p class="eyebrow"><span class="eyebrow-line"></span> READ WITH CARE</p><h3>A scouting prompt,<br>not a verdict.</h3></div><ul><li>Three draft classes provide a small sample.</li><li>Game movement depends on role, assignment, scheme, health, and opportunity.</li><li>The DB outcome is rookie defensive role, not coverage quality.</li><li>The archive has no QB Combine cohort; this scanner covers WRs and DBs.</li></ul></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>BEYOND THE STOPWATCH</span></a><p>Built for the NFL Big Data Bowl 2027. <a href="../README.md">Project README</a> · <a href="../writeup_draft.md">Writeup</a> · <a href="https://github.com/ianmason-dev/nfl-bdb-2027-scanner" target="_blank" rel="noreferrer">Source repo ↗</a></p></div><div class="wrap attribution">Cover photo: Aloverit / Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Football_in_grass.jpg" target="_blank" rel="noreferrer">Source and license</a>.</div></footer>
+  <script src="app.js" defer></script>
+</body>
+</html>

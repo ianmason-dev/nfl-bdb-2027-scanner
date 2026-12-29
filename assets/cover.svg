@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="720" viewBox="0 0 1440 720" role="img" aria-labelledby="title desc">
+  <title id="title">Beyond the Stopwatch</title>
+  <desc id="desc">A football on turf with player-tracking paths and the title Testing whether Combine movement carries into NFL play.</desc>
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#101c28" stop-opacity="1"/>
+      <stop offset=".42" stop-color="#101c28" stop-opacity=".94"/>
+      <stop offset=".78" stop-color="#101c28" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#101c28" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101c28" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#101c28" stop-opacity=".68"/>
+    </linearGradient>
+    <clipPath id="photo"><rect width="1440" height="720" rx="28"/></clipPath>
+    <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <g clip-path="url(#photo)">
+    <rect width="1440" height="720" fill="#101c28"/>
+    <image href="football-in-grass.jpg" x="730" y="-70" width="830" height="830" preserveAspectRatio="xMidYMid slice"/>
+    <rect width="1440" height="720" fill="url(#fade)"/>
+    <rect width="1440" height="720" fill="url(#shade)"/>
+    <g opacity=".12" stroke="#d9e4e8" stroke-width="2">
+      <path d="M700 0v720M820 0v720M940 0v720M1060 0v720M1180 0v720M1300 0v720"/>
+      <path d="M650 100h790M650 220h790M650 340h790M650 460h790M650 580h790"/>
+    </g>
+    <path d="M655 529 C758 510 785 378 875 390 S1048 496 1134 390 S1270 235 1400 246" fill="none" stroke="#70d8c5" stroke-width="9" opacity=".35" filter="url(#soft)"/>
+    <path d="M655 529 C758 510 785 378 875 390 S1048 496 1134 390 S1270 235 1400 246" fill="none" stroke="#70d8c5" stroke-width="4" stroke-linecap="round"/>
+    <path d="M690 604 C817 575 845 470 945 460 S1090 330 1190 346 S1300 441 1402 414" fill="none" stroke="#e0aa57" stroke-width="3" stroke-dasharray="7 12" opacity=".9"/>
+    <g fill="#70d8c5" stroke="#101c28" stroke-width="5">
+      <circle cx="655" cy="529" r="10"/><circle cx="875" cy="390" r="10"/><circle cx="1134" cy="390" r="10"/><circle cx="1400" cy="246" r="10"/>
+    </g>
+    <g fill="#e0aa57" stroke="#101c28" stroke-width="4"><circle cx="690" cy="604" r="8"/><circle cx="945" cy="460" r="8"/><circle cx="1190" cy="346" r="8"/></g>
+    <rect x="80" y="84" width="154" height="36" rx="18" fill="#183448" stroke="#2e5968"/>
+    <circle cx="101" cy="102" r="5" fill="#70d8c5"/>
+    <text x="117" y="108" fill="#c8d8dd" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">NFL BIG DATA BOWL 2027</text>
+    <text x="80" y="245" fill="#f6f7f2" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-3">BEYOND THE</text>
+    <text x="80" y="329" fill="#f6f7f2" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-3">STOPWATCH</text>
+    <rect x="82" y="371" width="72" height="5" rx="2.5" fill="#70d8c5"/>
+    <text x="80" y="425" fill="#d4e0e3" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">Testing whether Combine movement</text>
+    <text x="80" y="462" fill="#d4e0e3" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">carries into NFL play for WRs and DBs</text>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing=".7">
+      <rect x="80" y="535" width="118" height="38" rx="19" fill="#183448"/><text x="101" y="559" fill="#dce8e9">MOVEMENT</text>
+      <rect x="211" y="535" width="80" height="38" rx="19" fill="#183448"/><text x="231" y="559" fill="#dce8e9">WR + DB</text>
+      <rect x="304" y="535" width="108" height="38" rx="19" fill="#183448"/><text x="324" y="559" fill="#dce8e9">2023–25</text>
+    </g>
+    <text x="80" y="660" fill="#a9bdc5" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing=".8">COMBINE TRACKING  /  ROOKIE PASS PLAYS  /  SCOUTING QUESTIONS</text>
+  </g>
+</svg>

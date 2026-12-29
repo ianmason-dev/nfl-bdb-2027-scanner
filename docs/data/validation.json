@@ -1,0 +1,38 @@
+[
+  {
+    "position": "WR",
+    "model": "traditional_only",
+    "train_n_2023_2024": 70,
+    "scan_n_2025": 37,
+    "evaluated_n_2025": 37,
+    "test_mae": 0.7469678865477128,
+    "test_spearman": 0.5843750569878946
+  },
+  {
+    "position": "WR",
+    "model": "traditional_plus_sensor",
+    "train_n_2023_2024": 70,
+    "scan_n_2025": 37,
+    "evaluated_n_2025": 37,
+    "test_mae": 0.7324612322153581,
+    "test_spearman": 0.3138197647015284
+  },
+  {
+    "position": "DB",
+    "model": "traditional_only",
+    "train_n_2023_2024": 85,
+    "scan_n_2025": 37,
+    "evaluated_n_2025": 37,
+    "test_mae": 0.8342969975084406,
+    "test_spearman": 0.3567612896881017
+  },
+  {
+    "position": "DB",
+    "model": "traditional_plus_sensor",
+    "train_n_2023_2024": 85,
+    "scan_n_2025": 37,
+    "evaluated_n_2025": 37,
+    "test_mae": 0.8437024188065979,
+    "test_spearman": 0.39222032253742634
+  }
+]

@@ -2,6 +2,10 @@
 
 ## Testing whether Combine movement carries into NFL play for WRs and DBs
 
+[Open the judge-facing project site](https://ianmason-dev.github.io/nfl-bdb-2027-scanner/)
+
+![Beyond the Stopwatch — Combine movement to NFL pass-play tracking](assets/cover.svg)
+
 The NFL Combine measures athletes in controlled drills. NFL football asks them to move in response to routes, opponents, and the ball. This project asks whether movement patterns seen at the Combine show up again during a player's rookie season.
 
 The scanner links 2023–2025 Combine tracking with rookie NFL pass-play tracking. It builds comparable movement profiles for wide receivers (WRs) and defensive backs (DBs), then checks whether a player's relative movement traits persist from the drill setting to game situations. It also gives scouts a way to search for a prospect, inspect their movement profile, and find earlier prospects with similar sensor measurements.
@@ -21,6 +25,8 @@ The goal is to make a useful scouting question easier to investigate—not to cl
 ## How it works
 
 ### Movement profiles
+
+![Four-step movement-transfer analysis: Combine tracking, movement profiles, rookie pass plays, and transfer test](assets/movement-method.svg)
 
 The analysis turns 10 Hz tracking into four movement measures: braking, re-acceleration, direction change, and path efficiency. It summarizes player attempts and standardizes results within draft year, position, and drill, so different drills are compared on a common scale without treating them as the same task.
 
@@ -80,6 +86,8 @@ python analyze.py /path/to/nfl-big-data-bowl-2027.zip --out-dir /path/to/output-
 
 | File or folder | Purpose |
 |:--|:--|
+| `docs/` | Responsive, judge-facing static website and interactive prospect lookup |
+| `assets/` | Project cover, method graphic, and image credits |
 | `scanner_notebook.ipynb` | Self-contained Kaggle notebook with analysis, figures, and `scan_prospect()` lookup |
 | `analyze.py` | Local command-line analysis pipeline |
 | `writeup_draft.md` | Competition writeup draft |
@@ -91,3 +99,7 @@ python analyze.py /path/to/nfl-big-data-bowl-2027.zip --out-dir /path/to/output-
 The archive has 229 WR/DB Combine prospects across three draft classes and no QB Combine cohort. Only three classes are available, movement-transfer comparisons include players with qualifying rookie tracking, and several factors outside the Combine affect NFL opportunities and movement. The eight position-by-trait transfer comparisons are exploratory and are not adjusted for multiple comparisons.
 
 Use the scanner to generate questions for film review and to organize historical comparisons. Treat the estimates as relative to these cohorts—not as a stand-alone player grade or a guarantee of future performance.
+
+## Image credits
+
+The cover photo is by Aloverit via Wikimedia Commons, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). It was resized and combined with project-authored title and tracking overlays. See [`assets/IMAGE_CREDITS.md`](assets/IMAGE_CREDITS.md) for details.
