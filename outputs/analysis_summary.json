@@ -1,0 +1,476 @@
+{
+  "combine_cohort_n": 229,
+  "combine_by_position": {
+    "DB": 122,
+    "WR": 107
+  },
+  "combine_by_year_position": {
+    "2023_DB": 35,
+    "2023_WR": 39,
+    "2024_DB": 50,
+    "2024_WR": 31,
+    "2025_DB": 37,
+    "2025_WR": 37
+  },
+  "rookie_outcome_n": {
+    "DB": 122,
+    "WR": 107
+  },
+  "sensor_attempts_n": 2346,
+  "sensor_model_features": [
+    "position_braking_rate",
+    "position_reaccel_rate",
+    "position_path_efficiency",
+    "position_turn_total"
+  ],
+  "sensor_feature_coverage": [
+    {
+      "draft_year": 2023,
+      "combine_position": "DB",
+      "forty_top_speed": 0.943,
+      "position_braking_rate": 1.0,
+      "position_reaccel_rate": 1.0,
+      "position_path_efficiency": 1.0,
+      "position_turn_total": 1.0,
+      "agility_braking_rate": 0.257,
+      "agility_reaccel_rate": 0.257,
+      "agility_path_efficiency": 0.257
+    },
+    {
+      "draft_year": 2023,
+      "combine_position": "WR",
+      "forty_top_speed": 0.846,
+      "position_braking_rate": 1.0,
+      "position_reaccel_rate": 1.0,
+      "position_path_efficiency": 1.0,
+      "position_turn_total": 1.0,
+      "agility_braking_rate": 0.333,
+      "agility_reaccel_rate": 0.333,
+      "agility_path_efficiency": 0.333
+    },
+    {
+      "draft_year": 2024,
+      "combine_position": "DB",
+      "forty_top_speed": 0.8,
+      "position_braking_rate": 1.0,
+      "position_reaccel_rate": 1.0,
+      "position_path_efficiency": 1.0,
+      "position_turn_total": 1.0,
+      "agility_braking_rate": 0.22,
+      "agility_reaccel_rate": 0.22,
+      "agility_path_efficiency": 0.22
+    },
+    {
+      "draft_year": 2024,
+      "combine_position": "WR",
+      "forty_top_speed": 0.903,
+      "position_braking_rate": 1.0,
+      "position_reaccel_rate": 1.0,
+      "position_path_efficiency": 1.0,
+      "position_turn_total": 1.0,
+      "agility_braking_rate": 0.387,
+      "agility_reaccel_rate": 0.387,
+      "agility_path_efficiency": 0.387
+    },
+    {
+      "draft_year": 2025,
+      "combine_position": "DB",
+      "forty_top_speed": 0.784,
+      "position_braking_rate": 1.0,
+      "position_reaccel_rate": 1.0,
+      "position_path_efficiency": 1.0,
+      "position_turn_total": 1.0,
+      "agility_braking_rate": 0.27,
+      "agility_reaccel_rate": 0.27,
+      "agility_path_efficiency": 0.27
+    },
+    {
+      "draft_year": 2025,
+      "combine_position": "WR",
+      "forty_top_speed": 0.892,
+      "position_braking_rate": 1.0,
+      "position_reaccel_rate": 1.0,
+      "position_path_efficiency": 1.0,
+      "position_turn_total": 1.0,
+      "agility_braking_rate": 0.351,
+      "agility_reaccel_rate": 0.351,
+      "agility_path_efficiency": 0.351
+    }
+  ],
+  "rookie_outcome_rows": 229,
+  "rookie_game_movement_players": 166,
+  "rookie_game_movement_pass_plays": 30436,
+  "movement_transfer": [
+    {
+      "position": "WR",
+      "draft_year": 2023,
+      "trait": "braking",
+      "n": 30,
+      "spearman_r": -0.09246433506668701,
+      "bootstrap_95pct_low": -0.44446730349969327,
+      "bootstrap_95pct_high": 0.276440003527093,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "WR",
+      "draft_year": 2024,
+      "trait": "braking",
+      "n": 27,
+      "spearman_r": 0.019437880934904613,
+      "bootstrap_95pct_low": -0.33059518837741886,
+      "bootstrap_95pct_high": 0.391084277747748,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "WR",
+      "draft_year": 2025,
+      "trait": "braking",
+      "n": 23,
+      "spearman_r": 0.05912652625629994,
+      "bootstrap_95pct_low": -0.353138134478986,
+      "bootstrap_95pct_high": 0.4448265184622721,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "WR",
+      "draft_year": "all",
+      "trait": "braking",
+      "n": 80,
+      "spearman_r": -0.012016453371093744,
+      "bootstrap_95pct_low": -0.2554363899765347,
+      "bootstrap_95pct_high": 0.22305453178845022,
+      "pooling": "class-stratified Fisher-z"
+    },
+    {
+      "position": "WR",
+      "draft_year": 2023,
+      "trait": "reacceleration",
+      "n": 30,
+      "spearman_r": -0.027808676307007785,
+      "bootstrap_95pct_low": -0.4038279548187368,
+      "bootstrap_95pct_high": 0.3640097057802596,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "WR",
+      "draft_year": 2024,
+      "trait": "reacceleration",
+      "n": 27,
+      "spearman_r": 0.018315018315018316,
+      "bootstrap_95pct_low": -0.3661084411060706,
+      "bootstrap_95pct_high": 0.40357031358597034,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "WR",
+      "draft_year": 2025,
+      "trait": "reacceleration",
+      "n": 23,
+      "spearman_r": 0.05386706366572391,
+      "bootstrap_95pct_low": -0.37414730475664737,
+      "bootstrap_95pct_high": 0.47854449245281155,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "WR",
+      "draft_year": "all",
+      "trait": "reacceleration",
+      "n": 80,
+      "spearman_r": 0.010801929416347975,
+      "bootstrap_95pct_low": -0.23552419639643732,
+      "bootstrap_95pct_high": 0.2655026746213282,
+      "pooling": "class-stratified Fisher-z"
+    },
+    {
+      "position": "WR",
+      "draft_year": 2023,
+      "trait": "path_efficiency",
+      "n": 30,
+      "spearman_r": 0.10344827586206896,
+      "bootstrap_95pct_low": -0.2363786676052541,
+      "bootstrap_95pct_high": 0.4907387260634884,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "WR",
+      "draft_year": 2024,
+      "trait": "path_efficiency",
+      "n": 27,
+      "spearman_r": -0.010378510378510378,
+      "bootstrap_95pct_low": -0.4506390660545986,
+      "bootstrap_95pct_high": 0.3913531202367915,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "WR",
+      "draft_year": 2025,
+      "trait": "path_efficiency",
+      "n": 23,
+      "spearman_r": 0.13339920948616601,
+      "bootstrap_95pct_low": -0.37218856972873937,
+      "bootstrap_95pct_high": 0.5825090789921824,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "WR",
+      "draft_year": "all",
+      "trait": "path_efficiency",
+      "n": 80,
+      "spearman_r": 0.07364136711072411,
+      "bootstrap_95pct_low": -0.1868646818294096,
+      "bootstrap_95pct_high": 0.33775801520475796,
+      "pooling": "class-stratified Fisher-z"
+    },
+    {
+      "position": "WR",
+      "draft_year": 2023,
+      "trait": "turn_total",
+      "n": 30,
+      "spearman_r": -0.08075639599555061,
+      "bootstrap_95pct_low": -0.4504329906425388,
+      "bootstrap_95pct_high": 0.2874961780211458,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "WR",
+      "draft_year": 2024,
+      "trait": "turn_total",
+      "n": 27,
+      "spearman_r": 0.21062271062271062,
+      "bootstrap_95pct_low": -0.25177687354044304,
+      "bootstrap_95pct_high": 0.598598369892414,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "WR",
+      "draft_year": 2025,
+      "trait": "turn_total",
+      "n": 23,
+      "spearman_r": -0.05434782608695652,
+      "bootstrap_95pct_low": -0.47426422980597943,
+      "bootstrap_95pct_high": 0.37549958520034576,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "WR",
+      "draft_year": "all",
+      "trait": "turn_total",
+      "n": 80,
+      "spearman_r": 0.02617063020363852,
+      "bootstrap_95pct_low": -0.20812314168752485,
+      "bootstrap_95pct_high": 0.2897392259693042,
+      "pooling": "class-stratified Fisher-z"
+    },
+    {
+      "position": "DB",
+      "draft_year": 2023,
+      "trait": "braking",
+      "n": 27,
+      "spearman_r": -0.3217338217338217,
+      "bootstrap_95pct_low": -0.6396500826222709,
+      "bootstrap_95pct_high": 0.07839206125994284,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "DB",
+      "draft_year": 2024,
+      "trait": "braking",
+      "n": 34,
+      "spearman_r": -0.5815417299255801,
+      "bootstrap_95pct_low": -0.8130899904705816,
+      "bootstrap_95pct_high": -0.2679978665889699,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "DB",
+      "draft_year": 2025,
+      "trait": "braking",
+      "n": 25,
+      "spearman_r": -0.12159040061233298,
+      "bootstrap_95pct_low": -0.5100275815252986,
+      "bootstrap_95pct_high": 0.23963379929117082,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "DB",
+      "draft_year": "all",
+      "trait": "braking",
+      "n": 86,
+      "spearman_r": -0.38552083647544927,
+      "bootstrap_95pct_low": -0.596611406102485,
+      "bootstrap_95pct_high": -0.1565923183076956,
+      "pooling": "class-stratified Fisher-z"
+    },
+    {
+      "position": "DB",
+      "draft_year": 2023,
+      "trait": "reacceleration",
+      "n": 27,
+      "spearman_r": -0.006105006105006104,
+      "bootstrap_95pct_low": -0.38768383351081,
+      "bootstrap_95pct_high": 0.3395511688847774,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "DB",
+      "draft_year": 2024,
+      "trait": "reacceleration",
+      "n": 34,
+      "spearman_r": 0.11413292589763176,
+      "bootstrap_95pct_low": -0.25018031254378437,
+      "bootstrap_95pct_high": 0.45180993526425045,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "DB",
+      "draft_year": 2025,
+      "trait": "reacceleration",
+      "n": 25,
+      "spearman_r": 0.1769230769230769,
+      "bootstrap_95pct_low": -0.22324791527295917,
+      "bootstrap_95pct_high": 0.5714285714285714,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "DB",
+      "draft_year": "all",
+      "trait": "reacceleration",
+      "n": 86,
+      "spearman_r": 0.09504706341768103,
+      "bootstrap_95pct_low": -0.13112943970142574,
+      "bootstrap_95pct_high": 0.335025069988344,
+      "pooling": "class-stratified Fisher-z"
+    },
+    {
+      "position": "DB",
+      "draft_year": 2023,
+      "trait": "path_efficiency",
+      "n": 27,
+      "spearman_r": 0.18315018315018314,
+      "bootstrap_95pct_low": -0.22470432310168195,
+      "bootstrap_95pct_high": 0.5315333709232276,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "DB",
+      "draft_year": 2024,
+      "trait": "path_efficiency",
+      "n": 34,
+      "spearman_r": 0.0013750954927425514,
+      "bootstrap_95pct_low": -0.3860601693630018,
+      "bootstrap_95pct_high": 0.38168538329445534,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "DB",
+      "draft_year": 2025,
+      "trait": "path_efficiency",
+      "n": 25,
+      "spearman_r": -0.06538461538461539,
+      "bootstrap_95pct_low": -0.49947538871567587,
+      "bootstrap_95pct_high": 0.42050543339021673,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "DB",
+      "draft_year": "all",
+      "trait": "path_efficiency",
+      "n": 86,
+      "spearman_r": 0.03956217023997794,
+      "bootstrap_95pct_low": -0.21306011993177348,
+      "bootstrap_95pct_high": 0.26009559769339274,
+      "pooling": "class-stratified Fisher-z"
+    },
+    {
+      "position": "DB",
+      "draft_year": 2023,
+      "trait": "turn_total",
+      "n": 27,
+      "spearman_r": 0.08913308913308912,
+      "bootstrap_95pct_low": -0.2668046653633193,
+      "bootstrap_95pct_high": 0.4548527364539787,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "DB",
+      "draft_year": 2024,
+      "trait": "turn_total",
+      "n": 34,
+      "spearman_r": -0.15660809778456838,
+      "bootstrap_95pct_low": -0.481751782642363,
+      "bootstrap_95pct_high": 0.1705350042400696,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "DB",
+      "draft_year": 2025,
+      "trait": "turn_total",
+      "n": 25,
+      "spearman_r": 0.2561538461538462,
+      "bootstrap_95pct_low": -0.21470851191230067,
+      "bootstrap_95pct_high": 0.6538473828103263,
+      "pooling": "within-class Spearman"
+    },
+    {
+      "position": "DB",
+      "draft_year": "all",
+      "trait": "turn_total",
+      "n": 86,
+      "spearman_r": 0.03911616457138347,
+      "bootstrap_95pct_low": -0.16901422113923337,
+      "bootstrap_95pct_high": 0.2614377103986309,
+      "pooling": "class-stratified Fisher-z"
+    }
+  ],
+  "validation": [
+    {
+      "position": "WR",
+      "model": "traditional_only",
+      "train_n_2023_2024": 70,
+      "scan_n_2025": 37,
+      "evaluated_n_2025": 37,
+      "alpha_selected_on_2024": 100,
+      "selection_mae_2024": 0.6446947994357857,
+      "test_mae": 0.7469678865477128,
+      "test_spearman": 0.5843750569878946
+    },
+    {
+      "position": "WR",
+      "model": "traditional_plus_sensor",
+      "train_n_2023_2024": 70,
+      "scan_n_2025": 37,
+      "evaluated_n_2025": 37,
+      "alpha_selected_on_2024": 30,
+      "selection_mae_2024": 0.5789762424583696,
+      "test_mae": 0.7324612322153581,
+      "test_spearman": 0.3138197647015284
+    },
+    {
+      "position": "DB",
+      "model": "traditional_only",
+      "train_n_2023_2024": 85,
+      "scan_n_2025": 37,
+      "evaluated_n_2025": 37,
+      "alpha_selected_on_2024": 3,
+      "selection_mae_2024": 0.8807716660610297,
+      "test_mae": 0.8342969975084406,
+      "test_spearman": 0.3567612896881017
+    },
+    {
+      "position": "DB",
+      "model": "traditional_plus_sensor",
+      "train_n_2023_2024": 85,
+      "scan_n_2025": 37,
+      "evaluated_n_2025": 37,
+      "alpha_selected_on_2024": 100,
+      "selection_mae_2024": 0.9236711520186843,
+      "test_mae": 0.8437024188065979,
+      "test_spearman": 0.39222032253742634
+    }
+  ],
+  "limits": [
+    "Only three draft classes are available; 2025 is the newest held-out class and is small.",
+    "WR score combines route opportunity, target rate, and yards per route within each class; no rookie play rows are scored as zero opportunity.",
+    "DB outcome measures rookie defensive role; the supplied play file does not provide broad, direct coverage-quality outcomes for this cohort."
+  ]
+}

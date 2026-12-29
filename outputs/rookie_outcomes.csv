@@ -1,0 +1,230 @@
+draft_year,nfl_id,combine_position,nfl_position,display_name,rookie_routes,rookie_targets,rookie_rec_yards,avg_route_separation,target_rate,yards_per_route,outcome_score,outcome_type,rookie_defensive_plays,rookie_coverage_assignments,rookie_tackles,tackles_per_100_def_plays
+2023,56056,WR,WR,Trey Palmer,434.0,68.0,385.0,2.927234768867495,0.15668202764976957,0.8870967741935484,0.36995638019535976,WR rookie role and production,,,,
+2023,56118,WR,WR,Ronnie Bell,64.0,13.0,68.0,2.61675250530243,0.203125,1.0625,0.3419715281304077,WR rookie role and production,,,,
+2023,55885,WR,WR,Quentin Johnston,459.0,67.0,431.0,1.993882179260255,0.14596949891067537,0.9389978213507625,0.361062725633808,WR rookie role and production,,,,
+2023,55920,WR,WR,Rashee Rice,371.0,102.0,938.0,2.88225603103638,0.2749326145552561,2.5283018867924527,1.453012275383627,WR rookie role and production,,,,
+2023,56198,WR,WR,Dontay Demus,0.0,0.0,0.0,,0.0,0.0,-1.412373975644316,WR rookie role and production,,,,
+2023,56238,WR,WR,Jadon Haselwood,0.0,0.0,0.0,,0.0,0.0,-1.412373975644316,WR rookie role and production,,,,
+2023,56109,WR,WR,Jalen Brooks,29.0,6.0,64.0,2.04137206077576,0.20689655172413793,2.206896551724138,0.7224967663220996,WR rookie role and production,,,,
+2023,56541,WR,WR,Rakim Jarrett,46.0,9.0,60.0,2.6561062335968,0.1956521739130435,1.3043478260869565,0.37022223463697207,WR rookie role and production,,,,
+2023,56371,WR,WR,Jalen Wayne,0.0,0.0,0.0,,0.0,0.0,-1.412373975644316,WR rookie role and production,,,,
+2023,56052,WR,WR,Kayshon Boutte,78.0,7.0,19.0,2.4054135084152204,0.08974358974358974,0.24358974358974358,-0.37648846487142157,WR rookie role and production,,,,
+2023,55959,WR,WR,Michael Wilson,396.0,57.0,561.0,2.4669268131256104,0.14393939393939395,1.4166666666666667,0.531642365102989,WR rookie role and production,,,,
+2023,55928,WR,WR,Marvin Mims,240.0,33.0,377.0,2.84480237960815,0.1375,1.5708333333333333,0.5025830206623976,WR rookie role and production,,,,
+2023,55915,WR,WR,Jayden Reed,368.0,94.0,793.0,2.89032864570618,0.2554347826086957,2.154891304347826,1.2269464337013116,WR rookie role and production,,,,
+2023,56015,WR,WR,Justin Shorter,0.0,0.0,0.0,,0.0,0.0,-1.412373975644316,WR rookie role and production,,,,
+2023,55938,WR,WR,Jalin Hyatt,373.0,40.0,373.0,2.980729460716245,0.10723860589812333,1.0,0.21882819922816477,WR rookie role and production,,,,
+2023,55884,WR,WR,Jaxon Smith-Njigba,454.0,93.0,628.0,3.00261545181274,0.20484581497797358,1.3832599118942732,0.7547387963634029,WR rookie role and production,,,,
+2023,56121,WR,WR,Grant DuBose,0.0,0.0,0.0,,0.0,0.0,-1.412373975644316,WR rookie role and production,,,,
+2023,56361,WR,WR,Jaray Jenkins,0.0,0.0,0.0,,0.0,0.0,-1.412373975644316,WR rookie role and production,,,,
+2023,55965,WR,WR,Tre Tucker,216.0,34.0,331.0,2.6560205221176147,0.1574074074074074,1.5324074074074074,0.5430775760414254,WR rookie role and production,,,,
+2023,55939,WR,WR,Cedric Tillman,344.0,44.0,224.0,2.51340413093567,0.12790697674418605,0.6511627906976745,0.13642955729859785,WR rookie role and production,,,,
+2023,56084,WR,WR,Antoine Green,48.0,2.0,2.0,2.20438194274902,0.041666666666666664,0.041666666666666664,-0.6994379436485451,WR rookie role and production,,,,
+2023,55998,WR,WR,Tyler Scott,236.0,32.0,168.0,2.8109883069992048,0.13559322033898305,0.711864406779661,0.1364114962928615,WR rookie role and production,,,,
+2023,56070,WR,WR,Xavier Hutchinson,160.0,19.0,90.0,3.56698751449585,0.11875,0.5625,-0.04021095805531919,WR rookie role and production,,,,
+2023,55887,WR,WR,Jordan Addison,582.0,108.0,911.0,2.66821002960205,0.18556701030927836,1.5652920962199313,0.7962602253204509,WR rookie role and production,,,,
+2023,56075,WR,WR,Demario Douglas,317.0,79.0,561.0,3.24556612968445,0.24921135646687698,1.7697160883280758,1.0237125605804835,WR rookie role and production,,,,
+2023,56559,WR,WR,Mitch Tinsley,2.0,0.0,0.0,7.499425411224345,0.0,0.0,-1.2580757032286,WR rookie role and production,,,,
+2023,56042,WR,WR,Puka Nacua,557.0,160.0,1486.0,2.34104681015015,0.2872531418312388,2.66786355475763,1.612027080825472,WR rookie role and production,,,,
+2023,55934,WR,WR,Tank Dell,301.0,75.0,709.0,2.7151780128479004,0.24916943521594684,2.355481727574751,1.2597657332544425,WR rookie role and production,,,,
+2023,56220,WR,WR,Malik Heath,111.0,24.0,125.0,3.35073137283325,0.21621621621621623,1.1261261261261262,0.491655300954897,WR rookie role and production,,,,
+2023,55990,WR,WR,Derius Davis,69.0,17.0,66.0,4.99496746063232,0.2463768115942029,0.9565217391304348,0.4630217854709661,WR rookie role and production,,,,
+2023,56232,WR,WR,Bryce Ford-Wheaton,0.0,0.0,0.0,,0.0,0.0,-1.412373975644316,WR rookie role and production,,,,
+2023,55904,WR,WR,Jonathan Mingo,518.0,85.0,418.0,2.1800229549408,0.1640926640926641,0.806949806949807,0.3879470773113989,WR rookie role and production,,,,
+2023,56060,WR,WR,A.T. Perry,192.0,18.0,246.0,2.370321393013005,0.09375,1.28125,0.19456304650357267,WR rookie role and production,,,,
+2023,56062,WR,TE,Elijah Higgins,87.0,19.0,163.0,3.2912003993988,0.21839080459770116,1.8735632183908046,0.7762087347356538,WR rookie role and production,,,,
+2023,56471,WR,WR,Jake Bobo,136.0,25.0,196.0,2.87868893146515,0.18382352941176472,1.4411764705882353,0.5350421192408872,WR rookie role and production,,,,
+2023,56563,WR,WR,Jacob Copeland,0.0,0.0,0.0,,0.0,0.0,-1.412373975644316,WR rookie role and production,,,,
+2023,56239,WR,WR,Joseph Ngata,0.0,0.0,0.0,,0.0,0.0,-1.412373975644316,WR rookie role and production,,,,
+2023,56248,WR,WR,Jason Brownlee,175.0,8.0,56.0,2.8342547416687,0.045714285714285714,0.32,-0.38969579134575155,WR rookie role and production,,,,
+2023,56071,WR,WR,Andrei Iosivas,140.0,25.0,116.0,2.73541593551636,0.17857142857142858,0.8285714285714286,0.26569162275683533,WR rookie role and production,,,,
+2024,57302,WR,WR,Jha'Quan Jackson,15.0,3.0,8.0,2.705955147743225,0.2,0.5333333333333333,-0.16800090554433778,WR rookie role and production,,,,
+2024,57263,WR,WR,Anthony Gould,7.0,1.0,23.0,3.8450133800506547,0.14285714285714285,3.2857142857142856,0.6204282159201672,WR rookie role and production,,,,
+2024,57345,WR,WR,Brenden Rice,2.0,0.0,0.0,1.460976600646974,0.0,0.0,-1.4147455974084455,WR rookie role and production,,,,
+2024,57373,WR,WR,Cornelius Johnson,0.0,0.0,0.0,,0.0,0.0,-1.588006121528762,WR rookie role and production,,,,
+2024,57355,WR,WR,Devaughn Vele,281.0,55.0,475.0,2.93301892280579,0.19572953736654805,1.690391459074733,0.7375965112236331,WR rookie role and production,,,,
+2024,57565,WR,WR,Isaiah Williams,9.0,3.0,6.0,2.84763050079346,0.3333333333333333,0.6666666666666666,0.32287776085044917,WR rookie role and production,,,,
+2024,57158,WR,WR,Ja'Lynn Polk,237.0,33.0,87.0,1.63367688655853,0.13924050632911392,0.3670886075949367,-0.0425051982794622,WR rookie role and production,,,,
+2024,57213,WR,WR,Jalen McMillan,360.0,58.0,461.0,2.974411249160765,0.16111111111111112,1.2805555555555554,0.47761543660225425,WR rookie role and production,,,,
+2024,57277,WR,WR,Jamari Thrash,85.0,7.0,22.0,2.33623623847961,0.08235294117647059,0.25882352941176473,-0.46494744249908065,WR rookie role and production,,,,
+2024,57231,WR,WR,Javon Baker,34.0,4.0,12.0,1.91300231218338,0.11764705882352941,0.35294117647058826,-0.4333018150150841,WR rookie role and production,,,,
+2024,57154,WR,WR,Keon Coleman,302.0,57.0,556.0,1.95730483531952,0.18874172185430463,1.8410596026490067,0.7832776896508822,WR rookie role and production,,,,
+2024,57221,WR,WR,Luke McCaffrey,222.0,24.0,168.0,2.96108078956604,0.10810810810810811,0.7567567567567568,-0.013967491594477336,WR rookie role and production,,,,
+2024,57304,WR,WR,Malik Washington,229.0,36.0,223.0,3.58477425575256,0.1572052401746725,0.9737991266375546,0.2670960443583465,WR rookie role and production,,,,
+2024,57824,WR,WR,Marcus Rosemy-Jacksaint,0.0,0.0,0.0,,0.0,0.0,-1.588006121528762,WR rookie role and production,,,,
+2024,57205,WR,WR,Roman Wilson,1.0,0.0,0.0,4.13813972473145,0.0,0.0,-1.478690901741869,WR rookie role and production,,,,
+2024,57130,WR,WR,Rome Odunze,556.0,101.0,734.0,2.4207707643508902,0.18165467625899281,1.3201438848920863,0.6407922186776137,WR rookie role and production,,,,
+2024,57361,WR,WR,Tahj Washington,0.0,0.0,0.0,,0.0,0.0,-1.588006121528762,WR rookie role and production,,,,
+2024,57223,WR,WR,Troy Franklin,254.0,53.0,263.0,3.23447060585022,0.20866141732283464,1.0354330708661417,0.5055448486729294,WR rookie role and production,,,,
+2024,57153,WR,WR,Xavier Legette,402.0,84.0,497.0,2.31138491630554,0.208955223880597,1.236318407960199,0.6603533739691785,WR rookie role and production,,,,
+2024,57201,WR,WR,Jermaine Burton,95.0,14.0,107.0,1.82789492607117,0.14736842105263157,1.1263157894736842,0.15348803773688316,WR rookie role and production,,,,
+2024,57256,WR,WR,Jacob Cowing,62.0,6.0,80.0,2.12334156036377,0.0967741935483871,1.2903225806451613,-0.040266259309787,WR rookie role and production,,,,
+2024,57660,WR,WR,Lideatrick Griffin,0.0,0.0,0.0,,0.0,0.0,-1.588006121528762,WR rookie role and production,,,,
+2024,57155,WR,WR,Ladd McConkey,465.0,112.0,1149.0,2.65277218818665,0.24086021505376345,2.470967741935484,1.306439256827,WR rookie role and production,,,,
+2024,57173,WR,WR,Adonai Mitchell,194.0,55.0,312.0,2.20864200592041,0.28350515463917525,1.6082474226804124,0.9824270125530287,WR rookie role and production,,,,
+2024,57152,WR,WR,Ricky Pearsall,289.0,46.0,400.0,2.440203428268435,0.15916955017301038,1.3840830449826989,0.4776415493665506,WR rookie role and production,,,,
+2024,57144,WR,WR,Brian Thomas,505.0,133.0,1282.0,2.72594928741455,0.2633663366336634,2.5386138613861386,1.4331111174743192,WR rookie role and production,,,,
+2024,57234,WR,WR,Devontez Walker,16.0,3.0,21.0,3.8698480129241952,0.1875,1.3125,0.10978845319457396,WR rookie role and production,,,,
+2024,57305,WR,WR,Johnny Wilson,138.0,15.0,38.0,2.32227349281311,0.10869565217391304,0.2753623188405797,-0.2815773725477905,WR rookie role and production,,,,
+2024,57291,WR,WR,Bub Means,89.0,15.0,118.0,2.703553915023805,0.16853932584269662,1.3258426966292134,0.3053849437132289,WR rookie role and production,,,,
+2024,57336,WR,WR,Ryan Flournoy,86.0,14.0,102.0,2.399945616722105,0.16279069767441862,1.186046511627907,0.22129230717218187,WR rookie role and production,,,,
+2024,57606,WR,WR,Jalen Coker,266.0,46.0,478.0,2.32509636878967,0.17293233082706766,1.7969924812030076,0.6848726920921612,WR rookie role and production,,,,
+2025,58734,WR,WR,Andrew Armstrong,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58883,WR,WR,Antwane Wells,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58315,WR,WR,Arian Smith,231.0,16.0,52.0,2.9084303379058847,0.06926406926406926,0.22510822510822512,0.04137922419347506,WR rookie role and production,,,,
+2025,58308,WR,WR,Chimere Dike,385.0,74.0,423.0,2.88105893135071,0.19220779220779222,1.0987012987012987,0.9491767211134383,WR rookie role and production,,,,
+2025,58449,WR,WR,Dominic Lovett,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58341,WR,WR,Elic Ayomanor,454.0,89.0,515.0,2.50018000602722,0.1960352422907489,1.1343612334801763,1.0011784608318932,WR rookie role and production,,,,
+2025,58313,WR,WR,Dont'e Thornton,228.0,30.0,135.0,2.0851160287857047,0.13157894736842105,0.5921052631578947,0.43054740843535755,WR rookie role and production,,,,
+2025,58901,WR,WR,Da'Quan Felton,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58514,WR,WR,Elijhah Badger,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58275,WR,WR,Isaac TeSlaa,277.0,27.0,239.0,2.1957546472549447,0.09747292418772563,0.8628158844765343,0.45859247485093885,WR rookie role and production,,,,
+2025,59278,WR,WR,Isaiah Bond,333.0,44.0,317.0,2.889972686767575,0.13213213213213212,0.9519519519519519,0.6478537228728702,WR rookie role and production,,,,
+2025,59004,WR,WR,Isaiah Neyor,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58717,WR,WR,Jacolby George,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58338,WR,WR,Jalen Royals,33.0,3.0,4.0,3.52149105072021,0.09090909090909091,0.12121212121212122,-0.18552181228178444,WR rookie role and production,,,,
+2025,58751,WR,WR,Ja'Corey Brooks,3.0,0.0,0.0,3.1301395893096897,0.0,0.0,-0.8520465514180072,WR rookie role and production,,,,
+2025,58263,WR,WR,Jack Bech,183.0,29.0,224.0,2.00800895690918,0.15846994535519127,1.2240437158469946,0.7869890956427357,WR rookie role and production,,,,
+2025,58239,WR,WR,Jayden Higgins,349.0,68.0,525.0,2.3321555852889997,0.19484240687679083,1.504297994269341,1.131357611224833,WR rookie role and production,,,,
+2025,58333,WR,WR,Jaylin Lane,186.0,32.0,225.0,2.76951277256012,0.17204301075268819,1.2096774193548387,0.8310850776178285,WR rookie role and production,,,,
+2025,58284,WR,WR,Jaylin Noel,197.0,35.0,292.0,2.89955401420593,0.17766497461928935,1.482233502538071,0.9837083903317717,WR rookie role and production,,,,
+2025,58413,WR,WR,Jimmy Horn,78.0,15.0,108.0,3.713614702224735,0.19230769230769232,1.3846153846153846,0.8685159288376335,WR rookie role and production,,,,
+2025,58343,WR,WR,Jordan Watkins,14.0,3.0,26.0,2.17830204963684,0.21428571428571427,1.8571428571428572,0.9415420449831716,WR rookie role and production,,,,
+2025,58494,WR,WR,Josh Kelly,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58447,WR,WR,Konata Mumpfield,168.0,23.0,92.0,2.20566880702972,0.13690476190476192,0.5476190476190477,0.3885935086708096,WR rookie role and production,,,,
+2025,58445,WR,WR,Kaden Prather,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58363,WR,WR,KeAndre Lambert-Smith,72.0,12.0,51.0,1.761659204959865,0.16666666666666666,0.7083333333333334,0.4564249281902019,WR rookie role and production,,,,
+2025,58721,WR,WR,Kobe Hudson,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58274,WR,WR,Kyle Williams,171.0,21.0,209.0,2.1038156747818,0.12280701754385964,1.2222222222222223,0.6496628091324148,WR rookie role and production,,,,
+2025,58408,WR,WR,LaJohntay Wester,27.0,0.0,0.0,3.07717394828796,0.0,0.0,-0.591968594502749,WR rookie role and production,,,,
+2025,58244,WR,WR,Luther Burden,233.0,60.0,652.0,3.103736519813535,0.2575107296137339,2.7982832618025753,1.8944739065691867,WR rookie role and production,,,,
+2025,58997,WR,WR,Nick Nash,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58279,WR,WR,Pat Bryant,282.0,49.0,378.0,2.914499640464785,0.17375886524822695,1.3404255319148937,0.9525064073045973,WR rookie role and production,,,,
+2025,58977,WR,WR,Roc Taylor,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58443,WR,WR,Ricky White,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58307,WR,WR,Tai Felton,20.0,3.0,25.0,2.7594854831695548,0.15,1.25,0.4785229181596917,WR rookie role and production,,,,
+2025,58440,WR,WR,Tez Johnson,282.0,44.0,322.0,3.319028973579405,0.15602836879432624,1.1418439716312057,0.7981362212030128,WR rookie role and production,,,,
+2025,58493,WR,WR,Traeshon Holden,0.0,0.0,0.0,,0.0,0.0,-1.037329826341178,WR rookie role and production,,,,
+2025,58968,WR,WR,Xavier Restrepo,21.0,7.0,41.0,3.11218571662903,0.3333333333333333,1.9523809523809523,1.4619076668131712,WR rookie role and production,,,,
+2023,56010,DB,SS,Jammie Robinson,,,,,,,0.11298224635489271,DB rookie defensive role,64.0,39,0,0.0
+2023,56020,DB,CB,Darrell Luter,,,,,,,0.11298224635489271,DB rookie defensive role,64.0,33,0,0.0
+2023,56099,DB,FS,Jason Taylor,,,,,,,-0.0833622104199901,DB rookie defensive role,39.0,29,0,0.0
+2023,56347,DB,SS,Brandon Joseph,,,,,,,-1.5751837815307854,DB rookie defensive role,0.0,0,0,
+2023,55978,DB,CB,Clark Phillips,,,,,,,0.8627153271306967,DB rookie defensive role,414.0,221,0,0.0
+2023,56023,DB,SS,Daniel Scott,,,,,,,-1.5751837815307854,DB rookie defensive role,0.0,0,0,
+2023,56007,DB,CB,Cameron Mitchell,,,,,,,0.7006852664749631,DB rookie defensive role,277.0,205,0,0.0
+2023,56003,DB,CB,Darius Rush,,,,,,,-0.0833622104199901,DB rookie defensive role,39.0,35,0,0.0
+2023,56567,DB,FS,Tyreque Jones,,,,,,,-1.5751837815307854,DB rookie defensive role,0.0,0,0,
+2023,55984,DB,SS,Chamarri Conner,,,,,,,0.73684222899234,DB rookie defensive role,303.0,200,0,0.0
+2023,56543,DB,SS,Kaevon Merriweather,,,,,,,0.47726978028426204,DB rookie defensive role,159.0,77,0,0.0
+2023,56025,DB,SS,Antonio Johnson,,,,,,,0.5065170149319458,DB rookie defensive role,171.0,109,0,0.0
+2023,56662,DB,FS,Rashad Torrence,,,,,,,-1.5751837815307854,DB rookie defensive role,0.0,0,0,
+2023,55916,DB,CB,Cam Smith,,,,,,,-0.3439469512620718,DB rookie defensive role,20.0,14,0,0.0
+2023,55888,DB,CB,Deonte Banks,,,,,,,1.1502746891861542,DB rookie defensive role,844.0,478,0,0.0
+2023,55912,DB,FS,Quan Martin,,,,,,,0.8119030947577452,DB rookie defensive role,365.0,235,0,0.0
+2023,56086,DB,CB,Jaylon Jones,,,,,,,1.1225441374932397,DB rookie defensive role,788.0,455,0,0.0
+2023,56045,DB,CB,Kei'Trel Clark,,,,,,,0.9087206144250048,DB rookie defensive role,464.0,259,0,0.0
+2023,55970,DB,CB,Kelee Ringo,,,,,,,0.56548425010746,DB rookie defensive role,198.0,105,0,0.0
+2023,55948,DB,CB,Riley Moss,,,,,,,-0.28994545448896114,DB rookie defensive role,23.0,19,0,0.0
+2023,55921,DB,CB,Tyrique Stevenson,,,,,,,1.1435182707612546,DB rookie defensive role,830.0,529,0,0.0
+2023,56089,DB,SS,DeMarcco Hellams,,,,,,,0.81629890430252,DB rookie defensive role,369.0,239,0,0.0
+2023,55931,DB,SS,Sydney Brown,,,,,,,0.7761116328415749,DB rookie defensive role,334.0,213,0,0.0
+2023,55960,DB,SS,Jordan Battle,,,,,,,0.9578002188467619,DB rookie defensive role,524.0,289,0,0.0
+2023,56250,DB,SS,Trey Dean,,,,,,,-1.5751837815307854,DB rookie defensive role,0.0,0,0,
+2023,55999,DB,SS,Jay Ward,,,,,,,-0.12597110885564156,DB rookie defensive role,35.0,23,0,0.0
+2023,56113,DB,SS,Brandon Hill,,,,,,,-1.2948677861786593,DB rookie defensive role,1.0,1,0,0.0
+2023,56117,DB,CB,Alex Austin,,,,,,,0.6005031776684101,DB rookie defensive role,216.0,112,0,0.0
+2023,56629,DB,CB,Anthony Johnson,,,,,,,-1.5751837815307854,DB rookie defensive role,0.0,0,0,
+2023,56474,DB,CB,Arquon Bush,,,,,,,-1.5751837815307854,DB rookie defensive role,0.0,0,0,
+2023,56107,DB,FS,Anthony Johnson,,,,,,,0.7355097385071852,DB rookie defensive role,302.0,193,0,0.0
+2023,56119,DB,FS,Gervarrius Owens,,,,,,,-1.5751837815307854,DB rookie defensive role,0.0,0,0,
+2023,56035,DB,FS,Christopher Smith,,,,,,,-0.30715700928165324,DB rookie defensive role,22.0,10,0,0.0
+2023,55909,DB,CB,Julius Brents,,,,,,,0.9364480784138518,DB rookie defensive role,497.0,288,0,0.0
+2023,55910,DB,SS,Brian Branch,,,,,,,1.0949720653180888,DB rookie defensive role,736.0,471,0,0.0
+2024,57331,DB,CB,Kamal Hadden,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57411,DB,FS,Andre' Sam,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57181,DB,SS,Cole Bishop,,,,,,,0.7326150446125635,DB rookie defensive role,358.0,205,0,0.0
+2024,57344,DB,FS,Daijahn Anthony,,,,,,,-0.4746177977509933,DB rookie defensive role,11.0,7,0,0.0
+2024,57282,DB,SS,Dominique Hampton,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57211,DB,CB,Elijah Jones,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57598,DB,CB,Isaiah Johnson,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57267,DB,CB,Jarvis Brownlee,,,,,,,1.063805962583877,DB rookie defensive role,911.0,479,0,0.0
+2024,57217,DB,CB,Jarrian Jones,,,,,,,0.9698253760768665,DB rookie defensive role,699.0,432,0,0.0
+2024,57270,DB,CB,Josh Newton,,,,,,,0.8531295598521244,DB rookie defensive role,503.0,324,0,0.0
+2024,57375,DB,CB,Kalen King,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57911,DB,CB,Josh Wallace,,,,,,,0.43425497085729564,DB rookie defensive role,154.0,80,0,0.0
+2024,57266,DB,CB,Kris Abrams-Draine,,,,,,,0.35498679285292406,DB rookie defensive role,123.0,86,0,0.0
+2024,57349,DB,CB,M.J. Devonshire,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57253,DB,RB,Sione Vaki,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57171,DB,CB,Mike Sainristil,,,,,,,1.088989088391567,DB rookie defensive role,978.0,544,0,0.0
+2024,57300,DB,CB,Marcellas Dial,,,,,,,0.10298105204807563,DB rookie defensive role,60.0,29,0,0.0
+2024,57185,DB,CB,Renardo Green,,,,,,,0.956379689270061,DB rookie defensive role,673.0,368,0,0.0
+2024,57389,DB,CB,Ryan Cooper,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57339,DB,CB,Daequan Hardy,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57261,DB,CB,Cam Hart,,,,,,,0.8206790119104753,DB rookie defensive role,459.0,301,0,0.0
+2024,57312,DB,CB,D.J. James,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57143,DB,CB,Quinyon Mitchell,,,,,,,1.080172073024478,DB rookie defensive role,954.0,568,0,0.0
+2024,57274,DB,CB,Deantre Prince,,,,,,,0.2856064820458496,DB rookie defensive role,101.0,50,0,0.0
+2024,57478,DB,CB,Christian Roland-Wallace,,,,,,,0.5158076198061591,DB rookie defensive role,194.0,140,0,0.0
+2024,57199,DB,FS,Calen Bullock,,,,,,,1.088626049006261,DB rookie defensive role,977.0,576,0,0.0
+2024,57877,DB,CB,Dwight McGlothern,,,,,,,-0.29315516423370486,DB rookie defensive role,19.0,11,0,0.0
+2024,57278,DB,CB,Chau Smith-Wade,,,,,,,0.6688363614970888,DB rookie defensive role,299.0,182,0,0.0
+2024,57257,DB,CB,Nehemiah Pritchett,,,,,,,0.4273120656672898,DB rookie defensive role,151.0,92,0,0.0
+2024,57232,DB,FS,Evan Williams,,,,,,,0.8320778724858677,DB rookie defensive role,474.0,297,0,0.0
+2024,57179,DB,SS,Javon Bullard,,,,,,,1.0114402988271771,DB rookie defensive role,786.0,465,0,0.0
+2024,57285,DB,FS,Jaylin Simpson,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57721,DB,FS,Demani Richardson,,,,,,,0.7728025613690643,DB rookie defensive role,401.0,199,0,0.0
+2024,57362,DB,ILB,James Williams,,,,,,,0.3188301184484537,DB rookie defensive role,111.0,44,0,0.0
+2024,57678,DB,DB,Josh Proctor,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57220,DB,FS,Kamren Kinchens,,,,,,,0.8607992867946201,DB rookie defensive role,514.0,330,0,0.0
+2024,57318,DB,SS,Patrick McMorris,,,,,,,-0.5768122532639102,DB rookie defensive role,8.0,8,0,0.0
+2024,57738,DB,FS,Millard Bradford,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57210,DB,SS,Tykee Smith,,,,,,,0.9226803529812326,DB rookie defensive role,612.0,443,0,0.0
+2024,57168,DB,SS,Tyler Nubin,,,,,,,1.0123419084675325,DB rookie defensive role,788.0,421,0,0.0
+2024,57377,DB,FS,Jaylen Key,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57272,DB,MLB,Jaylon Carlies,,,,,,,0.5939810850563475,DB rookie defensive role,242.0,89,0,0.0
+2024,57254,DB,SS,Jaden Hicks,,,,,,,0.7037686176015255,DB rookie defensive role,330.0,205,0,0.0
+2024,57164,DB,CB,Max Melton,,,,,,,0.8943430314987074,DB rookie defensive role,565.0,336,0,0.0
+2024,57315,DB,SS,Ryan Watts,,,,,,,-1.3573411454774154,DB rookie defensive role,0.0,0,0,
+2024,57191,DB,CB,Andru Phillips,,,,,,,0.9238374680356182,DB rookie defensive role,614.0,331,0,0.0
+2024,57163,DB,CB,Kamari Lassiter,,,,,,,1.0172602678198404,DB rookie defensive role,799.0,458,0,0.0
+2024,57145,DB,CB,Terrion Arnold,,,,,,,1.0775586738982639,DB rookie defensive role,947.0,604,0,0.0
+2024,57225,DB,FS,Dadrion Taylor-Demerson,,,,,,,0.6166331564473763,DB rookie defensive role,258.0,167,0,0.0
+2024,57347,DB,CB,Myles Harden,,,,,,,0.059681643652677176,DB rookie defensive role,53.0,35,0,0.0
+2025,58383,DB,CB,Bilhal Kone,,,,,,,-1.3699484466254475,DB rookie defensive role,0.0,0,0,
+2025,58490,DB,FS,Alijah Clark,,,,,,,-0.009984879465215557,DB rookie defensive role,40.0,22,0,0.0
+2025,58323,DB,CB,Billy Bowman,,,,,,,0.7200775160894051,DB rookie defensive role,300.0,185,0,0.0
+2025,58278,DB,CB,Azareye'h Thomas,,,,,,,0.7332220213809454,DB rookie defensive role,311.0,151,0,0.0
+2025,58293,DB,FS,Caleb Ransaw,,,,,,,-1.3699484466254475,DB rookie defensive role,0.0,0,0,
+2025,58992,DB,CB,Cobee Bryant,,,,,,,0.3273560500791233,DB rookie defensive role,102.0,62,0,0.0
+2025,58382,DB,CB,Dorian Strong,,,,,,,0.2697167695661002,DB rookie defensive role,87.0,48,0,0.0
+2025,58360,DB,FS,Dante Trader,,,,,,,0.842079809768508,DB rookie defensive role,419.0,248,0,0.0
+2025,58311,DB,SS,Craig Woodson,,,,,,,1.1409866668387827,DB rookie defensive role,949.0,554,0,0.0
+2025,58437,DB,SS,Hunter Wohler,,,,,,,-1.3699484466254475,DB rookie defensive role,0.0,0,0,
+2025,58772,DB,CB,Jabbar Muhammad,,,,,,,-1.3699484466254475,DB rookie defensive role,0.0,0,0,
+2025,58392,DB,SS,Jaylen Reed,,,,,,,0.2062621700809853,DB rookie defensive role,73.0,48,0,0.0
+2025,58302,DB,CB,Jaylin Smith,,,,,,,-0.10074605158758757,DB rookie defensive role,31.0,23,0,0.0
+2025,58298,DB,SS,Jonas Sanker,,,,,,,1.1516243475406691,DB rookie defensive role,977.0,503,0,0.0
+2025,58375,DB,FS,Jordan Hancock,,,,,,,0.46501835242891604,DB rookie defensive role,149.0,114,0,0.0
+2025,58327,DB,SS,Lathan Ransom,,,,,,,0.7614497330670245,DB rookie defensive role,336.0,223,0,0.0
+2025,58961,DB,DB,Jermari Harris,,,,,,,-1.3699484466254475,DB rookie defensive role,0.0,0,0,
+2025,58430,DB,FS,Kitan Crawford,,,,,,,0.4475167231349635,DB rookie defensive role,142.0,83,0,0.0
+2025,58365,DB,SS,Marques Sigle,,,,,,,0.8130575486587028,DB rookie defensive role,387.0,221,0,0.0
+2025,58926,DB,DB,Mello Dotson,,,,,,,-1.3699484466254475,DB rookie defensive role,0.0,0,0,
+2025,58336,DB,CB,Quincy Riley,,,,,,,0.9684016906263555,DB rookie defensive role,592.0,362,0,0.0
+2025,58419,DB,FS,R.J. Mickens,,,,,,,0.7526513663338903,DB rookie defensive role,328.0,208,0,0.0
+2025,58405,DB,SS,Rayuan Lane,,,,,,,0.3771449618626983,DB rookie defensive role,117.0,89,0,0.0
+2025,58290,DB,CB,Nohl Williams,,,,,,,0.8737992769906257,DB rookie defensive role,457.0,264,0,0.0
+2025,58417,DB,CB,Robert Longerbeam,,,,,,,-1.3699484466254475,DB rookie defensive role,0.0,0,0,
+2025,58350,DB,CB,Mac McWilliams,,,,,,,-0.1367962238125833,DB rookie defensive role,28.0,13,0,0.0
+2025,59000,DB,ILB,Malik Verdon,,,,,,,-1.3699484466254475,DB rookie defensive role,0.0,0,0,
+2025,58229,DB,FS,Malaki Starks,,,,,,,1.1831769901339357,DB rookie defensive role,1065.0,669,0,0.0
+2025,58880,DB,DB,O'Donnell Fortune,,,,,,,-1.3699484466254475,DB rookie defensive role,0.0,0,0,
+2025,58266,DB,CB,Trey Amos,,,,,,,0.9146158644427003,DB rookie defensive role,511.0,281,0,0.0
+2025,58973,DB,FS,Sebastian Castro,,,,,,,-1.3699484466254475,DB rookie defensive role,0.0,0,0,
+2025,58374,DB,CB,Zah Frazier,,,,,,,-1.3699484466254475,DB rookie defensive role,0.0,0,0,
+2025,58497,DB,DB,Zy Alexander,,,,,,,-1.3699484466254475,DB rookie defensive role,0.0,0,0,
+2025,58305,DB,CB,Upton Stout,,,,,,,0.9684016906263555,DB rookie defensive role,592.0,400,0,0.0
+2025,58273,DB,CB,Darien Porter,,,,,,,0.9775499032143764,DB rookie defensive role,607.0,297,0,0.0
+2025,58379,DB,CB,Denzel Burke,,,,,,,1.0185358557732527,DB rookie defensive role,679.0,381,0,0.0
+2025,58232,DB,CB,Maxwell Hairston,,,,,,,0.7742632057324371,DB rookie defensive role,348.0,180,0,0.0
