@@ -6,11 +6,13 @@
 
 ![Beyond the Stopwatch — Combine movement to NFL pass-play tracking](assets/cover.svg)
 
-The NFL Combine measures athletes in controlled drills. NFL football asks them to move in response to routes, opponents, and the ball. This project asks whether movement patterns seen at the Combine show up again during a player's rookie season.
+## Project description
 
-The scanner links 2023–2025 Combine tracking with rookie NFL pass-play tracking. It builds comparable movement profiles for wide receivers (WRs) and defensive backs (DBs), then checks whether a player's relative movement traits persist from the drill setting to game situations. It also gives scouts a way to search for a prospect, inspect their movement profile, and find earlier prospects with similar sensor measurements.
+**Beyond the Stopwatch** is an interactive scouting research tool for exploring whether movement measured at the NFL Combine carries into a player's rookie NFL pass plays. It connects 2023–2025 Combine sensor tracking to rookie game tracking, then lets a reader compare prospects across wide receivers (WRs) and defensive backs (DBs). The project covers 229 Combine prospects and more than 30,000 tracked rookie pass plays; the movement-transfer analysis uses the players with qualifying Combine and game samples.
 
-The goal is to make a useful scouting question easier to investigate—not to claim that a Combine score can guarantee NFL success.
+The scanner looks beyond straight-line speed. From 10 Hz player tracking, it derives braking, re-acceleration, direction change, and path efficiency. It summarizes each athlete's controlled drill attempts, standardizes the resulting measures within draft year, position, and drill, and compares those profiles with movement during tracked rookie pass plays. WR game samples require a recorded route; DB samples require a defensive coverage assignment. A searchable player view brings together Combine results, game movement when available, sample and opportunity counts, and the closest earlier-class profiles by sensor similarity.
+
+The research question is whether relative movement traits persist when the setting changes from a planned drill to live football. Pooled WR associations are generally close to zero. DB braking shows a negative association between Combine and rookie-game ranks, but the estimate varies across the three classes and has substantial uncertainty. A separate 2025 holdout checks whether sensor measures improve rookie outcome forecasts; results are mixed across positions and evaluation metrics. These findings make the scanner a way to surface comparisons for further review, not a career prediction or an automatic player grade. The supplied archive has no QB Combine cohort, so the current study covers WRs and DBs only.
 
 ## What the analysis found
 
