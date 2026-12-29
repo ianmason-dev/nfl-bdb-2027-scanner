@@ -1,14 +1,14 @@
-# Beyond the Stopwatch
+# Sunday Motion Lab
 
 ## Testing whether Combine movement carries into NFL play for WRs and DBs
 
 [Open the judge-facing project site](https://ianmason-dev.github.io/nfl-bdb-2027-scanner/)
 
-![Beyond the Stopwatch — Combine movement to NFL pass-play tracking](assets/cover.svg)
+![Sunday Motion Lab — Combine movement to NFL pass-play tracking](assets/cover.svg)
 
 ## Project description
 
-**Beyond the Stopwatch** is an interactive scouting research tool for exploring whether movement measured at the NFL Combine carries into a player's rookie NFL pass plays. It connects 2023–2025 Combine sensor tracking to rookie game tracking, then lets a reader compare prospects across wide receivers (WRs) and defensive backs (DBs). The project covers 229 Combine prospects and more than 30,000 tracked rookie pass plays; the movement-transfer analysis uses the players with qualifying Combine and game samples.
+**Sunday Motion Lab** is an interactive scouting research tool for exploring whether movement measured at the NFL Combine carries into a player's rookie NFL pass plays. It connects 2023–2025 Combine sensor tracking to rookie game tracking, then lets a reader compare prospects across wide receivers (WRs) and defensive backs (DBs). The project covers 229 Combine prospects and more than 30,000 tracked rookie pass plays; the movement-transfer analysis uses the players with qualifying Combine and game samples.
 
 The scanner looks beyond straight-line speed. From 10 Hz player tracking, it derives braking, re-acceleration, direction change, and path efficiency. It summarizes each athlete's controlled drill attempts, standardizes the resulting measures within draft year, position, and drill, and compares those profiles with movement during tracked rookie pass plays. WR game samples require a recorded route; DB samples require a defensive coverage assignment. A searchable player view brings together Combine results, game movement when available, sample and opportunity counts, and the closest earlier-class profiles by sensor similarity.
 
